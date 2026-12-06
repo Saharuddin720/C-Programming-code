@@ -41,7 +41,7 @@ int main()
 Q3. Count Vowels in a String:
 
 
-    #include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
